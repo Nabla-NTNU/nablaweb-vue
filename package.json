@@ -12,7 +12,7 @@
         "prepare": "husky"
     },
     "dependencies": {
-        "@intlify/core-base": "^12.0.0-alpha.9",
+        "@intlify/core-base": "^12.0.0-alpha.17",
         "@intlify/unplugin-vue-i18n": "^11.2.8",
         "@supabase/supabase-js": "^2.49.4",
         "@types/markdown-it": "^14.1.2",
@@ -20,7 +20,7 @@
         "postcss-import": "^16.1.0",
         "tsx": "^4.19.4",
         "vue": "^3.5.13",
-        "vue-i18n": "^11.4.18",
+        "vue-i18n": "^11.4.26",
         "vue-router": "^4.4.5"
     },
     "devDependencies": {
